@@ -1,4 +1,12 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-01-23
+### Vad jag har gjort idag
+* Färdigställt systemet för att rösta på olika alternativ för olika användare
+### Vad jag ska göra nästa gång
+* Göra ett sätt att räkna antalet röster på och visa upp det
+* Göra så att man inte kan skapa redan existerande alternativ för enskilda personer
+* Ge admin-rättigheter att ta bort alternativ
+
 ## 2020-01-22
 ### Vad jag har gjort idag
 * Skapat ett admin-inlogg som ska ha mer rättigheter
