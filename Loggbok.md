@@ -1,4 +1,12 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-01-28
+### Vad jag har gjort idag
+* Sett till att man kan räkna rösterna som varje alternativ har
+* Sett till att man tar bort gamla röster från att räknas
+### Vad jag ska göra nästa gång
+* Göra admin-rättigheter att kunna ta bort alternativ från att röstas på
+
+
 ## 2020-01-23
 ### Vad jag har gjort idag
 * Färdigställt systemet för att rösta på olika alternativ för olika användare
