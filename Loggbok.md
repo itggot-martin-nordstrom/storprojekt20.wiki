@@ -1,4 +1,12 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-01-30
+### Vad jag har gjort idag
+* Gjort att admin kan ta bort alternativ
+### Vad jag ska göra nästa gång
+* Göra det mer strukturerat för admin att få en överblick över alla alternativ
+* Ändra error-flowet genom notiser istället för en separat sida
+
+
 ## 2020-01-28
 ### Vad jag har gjort idag
 * Sett till att man kan räkna rösterna som varje alternativ har
