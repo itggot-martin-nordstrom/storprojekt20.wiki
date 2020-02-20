@@ -1,4 +1,11 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-02-20
+### Vad jag har gjort idag
+* Försökt komma igång igen efter lovet
+* Börjat med att dela in min app.rb i en model.rb
+### Vad jag ska göra nästa gång
+* Fortsätta dela upp min kod
+
 ## 2020-01-30
 ### Vad jag har gjort idag
 * Gjort att admin kan ta bort alternativ
