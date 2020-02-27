@@ -1,4 +1,14 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-02-27
+### Vad jag har gjort idag
+* Fortsatt dela upp min app.rb till app.rb och model.rb
+* Bug-fixat problem som har uppstått vid övergången
+* Gjort att admin kan ordna options efter olika parametrar
+### Vad jag ska göra nästa gång
+* Förhoppningsvis färdigställa uppdelningen
+* Snygga till koden
+
+
 ## 2020-02-20
 ### Vad jag har gjort idag
 * Försökt komma igång igen efter lovet
