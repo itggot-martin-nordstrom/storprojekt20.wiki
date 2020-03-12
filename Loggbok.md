@@ -1,5 +1,5 @@
 Welcome to the storprojekt20 loggbok!
-## 2020-03-05
+## 2020-03-12
 ### Vad jag har gjort idag
 * Fortsatt dela upp min app.rb i app.rb och model.rb
 * Haft ett betygssamtal med Emil angående mitt projekt
