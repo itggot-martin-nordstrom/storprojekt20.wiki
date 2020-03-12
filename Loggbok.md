@@ -1,5 +1,13 @@
 Welcome to the storprojekt20 loggbok!
 ## 2020-03-05
+### Vad jag har gjort idag
+* Fortsatt dela upp min app.rb i app.rb och model.rb
+* Haft ett betygssamtal med Emil angående mitt projekt
+### Vad jag ska göra nästa gång
+* Fixa min first_login så att du inte kan skapa ett konto och komma in utan att färdigställa ditt konto
+* Om jag har tid, kontrollera att min sida inte är tillgänglig utan att ha loggat in genom en before().
+
+## 2020-03-05
 ### Vad jag fick för feedback
 * 
 ### Vad jag har gjort idag
