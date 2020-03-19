@@ -1,4 +1,12 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-03-19
+### Vad jag har gjort idag
+* Fixat en before() do som ser till att du behöver vara inloggad för att kunna nå vissa sidor. Sidorna som du inte behöver vara inloggad för är de sidorna som man ännu inte är inloggad på, exempelvis "/" eller "/sign_up".
+* Jag har försökt reorganisera så att man inte kan komma längre än first_login och komplettera sin profil om man inte har gjort det än samt inte är admin.
+### Vad jag ska göra nästa gång
+* Fixa min first_login så att du inte kan skapa ett konto och komma in utan att färdigställa ditt konto
+* Om jag hinner, göra en timer-baserad funktion som ser till att du inte kan logga in hur många gånger som helst under en viss tidsperiod.
+
 ## 2020-03-12
 ### Vad jag har gjort idag
 * Fortsatt dela upp min app.rb i app.rb och model.rb
