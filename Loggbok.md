@@ -1,4 +1,12 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-03-26
+### Vad jag har gjort idag
+* Patchat upp sätt att komma in på sidan utan en fullständig profil genom att ändra på sökvägen.
+* Gjort ett väldigt primitivt sätt att hindra användare att försöka logga in många gånger genom att undersöka senaste loginförsöket med en Time.now
+* Utökat antalet sidor som man kan nå utan ett session[:id] då before() do hindrade att man kunde gå vidare med sin profil
+### Vad jag ska göra nästa gång
+* Jag känner mig relativt färdig med koden, då jag endast behöver flytta en funktion från app.rb till model.rb för att sedan kunna rensa och snygga upp koden.
+
 ## 2020-03-19
 ### Vad jag har gjort idag
 * Fixat en before() do som ser till att du behöver vara inloggad för att kunna nå vissa sidor. Sidorna som du inte behöver vara inloggad för är de sidorna som man ännu inte är inloggad på, exempelvis "/" eller "/sign_up".
