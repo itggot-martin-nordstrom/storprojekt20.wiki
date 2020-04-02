@@ -6,6 +6,7 @@ Welcome to the storprojekt20 loggbok!
 * Utökat antalet sidor som man kan nå utan ett session[:id] då before() do hindrade att man kunde gå vidare med sin profil
 ### Vad jag ska göra nästa gång
 * Jag känner mig relativt färdig med koden, då jag endast behöver flytta en funktion från app.rb till model.rb för att sedan kunna rensa och snygga upp koden.
+* Lägga in och ladda upp mitt ER-diagram
 
 ## 2020-03-19
 ### Vad jag har gjort idag
