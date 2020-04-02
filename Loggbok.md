@@ -1,4 +1,11 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-04-02
+### Vad jag har gjort idag
+* Färdigställt min kod genom att ta bort redundant eller oanvänd kod.
+* Funderat på hur jag, om på något sätt skulle göra projektet om jag gjorde om det. Jag kom fram till att jag antagligen hade haft ett separat TABLE för varje klass, istället för att ha det kopplat i mitt user-TABLE. Det hade gjort det mer lättläst. Jag hade antagligen också varit mer konsekvent bland mina kolumnnamn i olika TABLES för de delar som kan anses vara lika.
+### Vad jag ska göra nästa gång
+* Kolla med Emil hur jag ligger till, om något behöver kompletteras eller om jag kan anse mig själv färdig med projektet.
+
 ## 2020-03-26
 ### Vad jag har gjort idag
 * Patchat upp sätt att komma in på sidan utan en fullständig profil genom att ändra på sökvägen.
