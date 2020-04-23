@@ -1,4 +1,11 @@
 Welcome to the storprojekt20 loggbok!
+## 2020-04-23
+### Vad jag har gjort idag
+* Kommenterat och dokumenterat min kod enligt yardoc. Hittills är endast model.rb dokumenterad, men jag hoppas kunna färdigställa app.rb och kolla med Emil hur jag ligger till innan veckan är slut.
+### Vad jag ska göra nästa gång
+* Dokumentera app.rb och mina routes.
+* Kolla med Emil hur jag ligger till, om något behöver kompletteras eller om jag kan anse mig själv färdig med projektet.
+
 ## 2020-04-02
 ### Vad jag har gjort idag
 * Färdigställt min kod genom att ta bort redundant eller oanvänd kod.
